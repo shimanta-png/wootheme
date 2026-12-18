@@ -20,6 +20,19 @@ add_action( 'init', function () {
 	remove_action( 'woocommerce_sidebar', 'woocommerce_get_sidebar', 10 );
 } );
 
+// Sidebar for the product filter plugin (Product Filter by WBW, woo-product-filter).
+// Add its widget (or a Shortcode block with [wpf-filters id=1]) under Appearance > Widgets > Shop Filters.
+add_action( 'widgets_init', function () {
+	register_sidebar( array(
+		'name'          => 'Shop Filters',
+		'id'            => 'shop-filters',
+		'before_widget' => '<div id="%1$s" class="shop-filter-widget mb-4 %2$s">',
+		'after_widget'  => '</div>',
+		'before_title'  => '<h5 class="shop-filter-title mb-3">',
+		'after_title'   => '</h5>',
+	) );
+} );
+
 // Live cart count in the header (<span class="cart-count"> in header.php).
 add_filter( 'woocommerce_add_to_cart_fragments', function ( $fragments ) {
 	$fragments['span.cart-count'] = '<span class="cart-count badge bg-primary rounded-pill">' . (int) WC()->cart->get_cart_contents_count() . '</span>';

@@ -246,3 +246,7 @@ form.woocommerce-form-login, form.woocommerce-form-register, form.lost_reset_pas
 
 .show-password-input { background: none; border: 0; padding: 0; width: 1.5rem; height: 1.5rem; }
 .wishlist_table a.add_to_cart, .wishlist_table .product-add-to-cart a { display: inline-block; padding: .35rem .8rem; border-radius: .375rem; background: var(--bs-primary); color: #fff; text-decoration: none; }
+
+/* Shop filters (Product Filter plugin) */
+.shop-filters .shop-filter-widget { padding: 1rem; border: 1px solid #e5e7eb; border-radius: .5rem; background: #fff; }
+.shop-filters input[type=checkbox], .shop-filters input[type=radio] { width: auto; }

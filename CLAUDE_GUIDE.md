@@ -66,6 +66,17 @@ templates on purpose** (stock copies go out of date, and WooCommerce warns when 
   WooCommerce's default block versions ignore theme template overrides. The uploader fixes this when the item has `"woo_page"`.
 - Header cart count is `span.cart-count` and is refreshed by the `woocommerce_add_to_cart_fragments` filter in `inc/woocommerce.php`.
 
+### Shop filters (Product Filter by WBW, `woo-product-filter`)
+- The HTML's filter sidebar (categories, price, colour, size...) is **not built in the theme**. The plugin renders it. Keep only the sidebar column.
+- `archive-product.php` has a `Shop Filters` widget area (`shop-filters`, registered in `inc/woocommerce.php`). If it has widgets the page becomes sidebar + grid (cards switch to 3 per row), otherwise full width.
+- Do not hard-code filter markup or write filter JS/AJAX. The plugin needs the standard loop to stay intact: `ul.products`, `li.product`, `.woocommerce-result-count`, `.woocommerce-pagination`. Do not rename them.
+- Style the plugin's output in `assets/css/woocommerce.css` (section "Shop filters") to match the HTML's sidebar look.
+- After import tell the developer: create a filter in WBW > Product Filter, then add its widget (or `[wpf-filters id=1]` in a Shortcode widget) to Appearance > Widgets > Shop Filters.
+
+### Product gallery
+Left to WooCommerce and the developer's gallery plugin. Do not rebuild the gallery from the HTML: keep `do_action( 'woocommerce_before_single_product_summary' )` in `content-single-product.php`
+(it prints the gallery, which gallery plugins replace via filters or `wc_get_template`). Only style the surrounding column.
+
 ### Wishlist (YITH)
 Edit only `woocommerce/wishlist-view.php`. Keep (YITH's JavaScript depends on them): table classes `wishlist_table` and `wishlist_view` with the `data-pagination`, `data-per-page`, `data-page`, `data-id`, `data-token` attributes; row id `yith-wcwl-row-{id}` with `data-row-id`; link class `remove_from_wishlist`; `#bulk_add_to_cart`; input names `items[...]`; every `yith_wcwl_*` do_action / apply_filters call; the wishlist-view-footer and share template includes.
 The page `/wishlist/` contains `[yith_wcwl_wishlist]`. The loop button comes from YITH settings, not from the theme.

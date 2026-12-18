@@ -31,13 +31,24 @@ $banner_url = $banner_image ? wp_get_attachment_image_url( $banner_image, 'full'
 		<?php if ( $banner_text ) : ?>
 			<p class="lead mb-0"><?php echo esc_html( $banner_text ); ?></p>
 		<?php endif; ?>
+			</div>
+		</div>
 	</div>
 </section>
 
 <!-- Product Listing Section -->
+<?php $has_filters = is_active_sidebar( 'shop-filters' ); ?>
 <section class="py-5">
 	<div class="container">
 		<?php woocommerce_breadcrumb(); ?>
+		<div class="row g-4">
+			<?php if ( $has_filters ) : ?>
+				<!-- Filters: Product Filter plugin widget (Appearance > Widgets > Shop Filters) -->
+				<aside class="col-lg-3 shop-filters">
+					<?php dynamic_sidebar( 'shop-filters' ); ?>
+				</aside>
+			<?php endif; ?>
+			<div class="<?php echo $has_filters ? 'col-lg-9' : 'col-12'; ?>">
 		<?php do_action( 'woocommerce_before_shop_loop' ); ?>
 
 		<?php if ( woocommerce_product_loop() ) : ?>
@@ -60,6 +71,8 @@ $banner_url = $banner_image ? wp_get_attachment_image_url( $banner_image, 'full'
 		<?php else : ?>
 			<?php do_action( 'woocommerce_no_products_found' ); ?>
 		<?php endif; ?>
+			</div>
+		</div>
 	</div>
 </section>
 

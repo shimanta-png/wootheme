@@ -13,7 +13,7 @@ if ( ! is_a( $product, WC_Product::class ) || ! $product->is_visible() ) {
 
 $product_badge = get_field( 'product_badge', $product->get_id() );
 ?>
-<li <?php wc_product_class( 'col-6 col-md-4 col-lg-3', $product ); ?>>
+<li <?php wc_product_class( is_active_sidebar( 'shop-filters' ) ? 'col-6 col-md-4' : 'col-6 col-md-4 col-lg-3', $product ); ?>>
 	<div class="card h-100 border-0 shadow-sm product-card">
 		<div class="position-relative">
 			<a href="<?php the_permalink(); ?>"><?php echo wp_kses_post( $product->get_image( 'woocommerce_thumbnail', array( 'class' => 'card-img-top' ) ) ); ?></a>
