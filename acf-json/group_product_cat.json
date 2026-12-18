@@ -1,0 +1,33 @@
+{
+    "key": "group_product_cat",
+    "title": "Category Banner",
+    "fields": [
+        {
+            "key": "field_product_cat_cat_subtitle",
+            "label": "Subtitle",
+            "name": "cat_subtitle",
+            "type": "text"
+        },
+        {
+            "key": "field_product_cat_cat_banner",
+            "label": "Banner Image",
+            "name": "cat_banner",
+            "type": "image",
+            "return_format": "id"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "taxonomy",
+                "operator": "==",
+                "value": "product_cat"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "active": true,
+    "modified": 1797600000
+}

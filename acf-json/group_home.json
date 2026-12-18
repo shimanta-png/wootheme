@@ -1,0 +1,210 @@
+{
+    "key": "group_home",
+    "title": "Home Page",
+    "fields": [
+        {
+            "key": "field_home_tab_hero_slider",
+            "label": "Hero Slider",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_home_hero_slides",
+            "label": "Slides",
+            "name": "hero_slides",
+            "type": "repeater",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_home_hero_slides_image",
+                    "label": "Background Image",
+                    "name": "image",
+                    "type": "image",
+                    "return_format": "id"
+                },
+                {
+                    "key": "field_home_hero_slides_subtitle",
+                    "label": "Subtitle",
+                    "name": "subtitle",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_hero_slides_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_hero_slides_text",
+                    "label": "Text",
+                    "name": "text",
+                    "type": "textarea"
+                },
+                {
+                    "key": "field_home_hero_slides_button",
+                    "label": "Button",
+                    "name": "button",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        },
+        {
+            "key": "field_home_tab_benefits",
+            "label": "Benefits",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_home_benefits",
+            "label": "Benefits",
+            "name": "benefits",
+            "type": "repeater",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_home_benefits_icon",
+                    "label": "Icon class",
+                    "name": "icon",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_benefits_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_benefits_text",
+                    "label": "Text",
+                    "name": "text",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_home_tab_categories",
+            "label": "Categories",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_home_categories_heading",
+            "label": "Heading",
+            "name": "categories_heading",
+            "type": "text"
+        },
+        {
+            "key": "field_home_home_categories",
+            "label": "Categories",
+            "name": "home_categories",
+            "type": "taxonomy",
+            "taxonomy": "product_cat",
+            "field_type": "multi_select",
+            "return_format": "id",
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0
+        },
+        {
+            "key": "field_home_tab_featured_products",
+            "label": "Featured Products",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_home_featured_heading",
+            "label": "Heading",
+            "name": "featured_heading",
+            "type": "text"
+        },
+        {
+            "key": "field_home_featured_products",
+            "label": "Products",
+            "name": "featured_products",
+            "type": "relationship",
+            "post_type": [
+                "product"
+            ],
+            "return_format": "id",
+            "filters": [
+                "search"
+            ],
+            "max": 8
+        },
+        {
+            "key": "field_home_tab_promo_banners",
+            "label": "Promo Banners",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_home_promo_banners",
+            "label": "Banners",
+            "name": "promo_banners",
+            "type": "repeater",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_home_promo_banners_image",
+                    "label": "Image",
+                    "name": "image",
+                    "type": "image",
+                    "return_format": "id"
+                },
+                {
+                    "key": "field_home_promo_banners_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_promo_banners_text",
+                    "label": "Text",
+                    "name": "text",
+                    "type": "text"
+                },
+                {
+                    "key": "field_home_promo_banners_button",
+                    "label": "Button",
+                    "name": "button",
+                    "type": "link",
+                    "return_format": "array"
+                }
+            ]
+        },
+        {
+            "key": "field_home_tab_new_arrivals",
+            "label": "New Arrivals",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_home_new_heading",
+            "label": "Heading",
+            "name": "new_heading",
+            "type": "text"
+        },
+        {
+            "key": "field_home_new_count",
+            "label": "Number of products",
+            "name": "new_count",
+            "type": "number",
+            "default_value": 4
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_type",
+                "operator": "==",
+                "value": "front_page"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "active": true,
+    "modified": 1797600000
+}

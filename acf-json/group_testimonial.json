@@ -1,0 +1,26 @@
+{
+    "key": "group_testimonial",
+    "title": "Testimonial Details",
+    "fields": [
+        {
+            "key": "field_testimonial_testimonial_role",
+            "label": "Role / Company",
+            "name": "testimonial_role",
+            "type": "text"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "testimonial"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "active": true,
+    "modified": 1797600000
+}

@@ -1,0 +1,238 @@
+{
+    "key": "group_global",
+    "title": "Theme Options",
+    "fields": [
+        {
+            "key": "field_global_tab_header",
+            "label": "Header",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_global_header_logo",
+            "label": "Logo",
+            "name": "header_logo",
+            "type": "image",
+            "return_format": "id"
+        },
+        {
+            "key": "field_global_header_cta",
+            "label": "Header Button",
+            "name": "header_cta",
+            "type": "link",
+            "return_format": "array"
+        },
+        {
+            "key": "field_global_topbar_message",
+            "label": "Top Bar Message",
+            "name": "topbar_message",
+            "type": "text"
+        },
+        {
+            "key": "field_global_tab_footer",
+            "label": "Footer",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_global_footer_logo",
+            "label": "Footer Logo",
+            "name": "footer_logo",
+            "type": "image",
+            "return_format": "id"
+        },
+        {
+            "key": "field_global_footer_description",
+            "label": "Description",
+            "name": "footer_description",
+            "type": "textarea"
+        },
+        {
+            "key": "field_global_footer_menu_title",
+            "label": "Menu Title",
+            "name": "footer_menu_title",
+            "type": "text"
+        },
+        {
+            "key": "field_global_footer_copyright",
+            "label": "Copyright",
+            "name": "footer_copyright",
+            "type": "text",
+            "instructions": "{year} is replaced with the current year."
+        },
+        {
+            "key": "field_global_tab_contact",
+            "label": "Contact",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_global_contact_phone",
+            "label": "Phone",
+            "name": "contact_phone",
+            "type": "text"
+        },
+        {
+            "key": "field_global_contact_email",
+            "label": "Email",
+            "name": "contact_email",
+            "type": "email"
+        },
+        {
+            "key": "field_global_contact_address",
+            "label": "Address",
+            "name": "contact_address",
+            "type": "text"
+        },
+        {
+            "key": "field_global_tab_social",
+            "label": "Social",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_global_social_links",
+            "label": "Social Links",
+            "name": "social_links",
+            "type": "repeater",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_global_social_links_icon",
+                    "label": "Icon class",
+                    "name": "icon",
+                    "type": "text"
+                },
+                {
+                    "key": "field_global_social_links_url",
+                    "label": "URL",
+                    "name": "url",
+                    "type": "url"
+                }
+            ]
+        },
+        {
+            "key": "field_global_tab_shop",
+            "label": "Shop",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_global_shop_banner_title",
+            "label": "Shop Banner Title",
+            "name": "shop_banner_title",
+            "type": "text"
+        },
+        {
+            "key": "field_global_shop_banner_text",
+            "label": "Shop Banner Text",
+            "name": "shop_banner_text",
+            "type": "textarea"
+        },
+        {
+            "key": "field_global_shop_banner_image",
+            "label": "Shop Banner Image",
+            "name": "shop_banner_image",
+            "type": "image",
+            "return_format": "id"
+        },
+        {
+            "key": "field_global_tab_product_page",
+            "label": "Product Page",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_global_product_shipping_note",
+            "label": "Shipping Note",
+            "name": "product_shipping_note",
+            "type": "text"
+        },
+        {
+            "key": "field_global_product_trust_badges",
+            "label": "Trust Badges",
+            "name": "product_trust_badges",
+            "type": "repeater",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_global_product_trust_badges_icon",
+                    "label": "Icon class",
+                    "name": "icon",
+                    "type": "text"
+                },
+                {
+                    "key": "field_global_product_trust_badges_title",
+                    "label": "Title",
+                    "name": "title",
+                    "type": "text"
+                },
+                {
+                    "key": "field_global_product_trust_badges_text",
+                    "label": "Text",
+                    "name": "text",
+                    "type": "text"
+                }
+            ]
+        },
+        {
+            "key": "field_global_tab_faq",
+            "label": "FAQ",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_global_faq_heading",
+            "label": "Heading",
+            "name": "faq_heading",
+            "type": "text"
+        },
+        {
+            "key": "field_global_faq_items",
+            "label": "Questions",
+            "name": "faq_items",
+            "type": "repeater",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_global_faq_items_question",
+                    "label": "Question",
+                    "name": "question",
+                    "type": "text"
+                },
+                {
+                    "key": "field_global_faq_items_answer",
+                    "label": "Answer",
+                    "name": "answer",
+                    "type": "textarea"
+                }
+            ]
+        },
+        {
+            "key": "field_global_tab_testimonials",
+            "label": "Testimonials",
+            "name": "",
+            "type": "tab"
+        },
+        {
+            "key": "field_global_testimonials_heading",
+            "label": "Section Heading",
+            "name": "testimonials_heading",
+            "type": "text"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "theme-options"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "active": true,
+    "modified": 1797600000
+}

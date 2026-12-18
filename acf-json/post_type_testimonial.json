@@ -1,0 +1,46 @@
+{
+    "key": "post_type_testimonial",
+    "title": "Testimonials",
+    "post_type": "testimonial",
+    "menu_order": 0,
+    "active": true,
+    "labels": {
+        "name": "Testimonials",
+        "singular_name": "Testimonial",
+        "menu_name": "Testimonials",
+        "add_new_item": "Add New Testimonial",
+        "edit_item": "Edit Testimonial"
+    },
+    "public": false,
+    "publicly_queryable": false,
+    "show_ui": true,
+    "show_in_menu": true,
+    "show_in_nav_menus": false,
+    "show_in_admin_bar": true,
+    "show_in_rest": true,
+    "exclude_from_search": true,
+    "hierarchical": false,
+    "menu_icon": {
+        "type": "dashicons",
+        "value": "dashicons-format-quote"
+    },
+    "supports": [
+        "title",
+        "editor",
+        "thumbnail",
+        "excerpt",
+        "page-attributes"
+    ],
+    "taxonomies": [],
+    "has_archive": false,
+    "rewrite": {
+        "permalink_rewrite": "custom_permalink",
+        "slug": "testimonial",
+        "with_front": true,
+        "feeds": false,
+        "pages": true
+    },
+    "query_var": "post_type_key",
+    "can_export": true,
+    "modified": 1797600000
+}

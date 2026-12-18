@@ -1,0 +1,41 @@
+{
+    "key": "group_product",
+    "title": "Product Extras",
+    "fields": [
+        {
+            "key": "field_product_product_badge",
+            "label": "Badge (e.g. New, Best Seller)",
+            "name": "product_badge",
+            "type": "text"
+        },
+        {
+            "key": "field_product_product_highlights",
+            "label": "Highlights",
+            "name": "product_highlights",
+            "type": "repeater",
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_product_product_highlights_text",
+                    "label": "Text",
+                    "name": "text",
+                    "type": "text"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "product"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "active": true,
+    "modified": 1797600000
+}
